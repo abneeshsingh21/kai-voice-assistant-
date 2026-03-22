@@ -1,0 +1,15 @@
+{
+  "name": "@kai/google-gemini-cli-auth",
+  "version": "2026.2.18",
+  "private": true,
+  "description": "Kai Gemini CLI OAuth provider plugin",
+  "type": "module",
+  "devDependencies": {
+    "kai": "workspace:*"
+  },
+  "kai": {
+    "extensions": [
+      "./index.ts"
+    ]
+  }
+}

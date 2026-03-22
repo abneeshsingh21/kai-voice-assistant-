@@ -1,0 +1,56 @@
+
+> kai-control-ui@ build C:\Users\lenovo\Desktop\openclaw\ui
+> vite build
+
+[36mvite v7.3.1 [32mbuilding client environment for production...[36m[39m
+transforming...
+[plugin vite:resolve] Module "node:fs/promises" has been externalized for browser compatibility, imported by "C:/Users/lenovo/Desktop/openclaw/src/agents/tools/common.ts". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin vite:resolve] Module "node:path" has been externalized for browser compatibility, imported by "C:/Users/lenovo/Desktop/openclaw/src/media/mime.ts". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin vite:resolve] Module "node:fs/promises" has been externalized for browser compatibility, imported by "C:/Users/lenovo/Desktop/openclaw/src/media/image-ops.ts". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin vite:resolve] Module "node:os" has been externalized for browser compatibility, imported by "C:/Users/lenovo/Desktop/openclaw/src/media/image-ops.ts". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin vite:resolve] Module "node:path" has been externalized for browser compatibility, imported by "C:/Users/lenovo/Desktop/openclaw/src/media/image-ops.ts". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin vite:resolve] Module "node:util" has been externalized for browser compatibility, imported by "C:/Users/lenovo/Desktop/openclaw/src/logging/subsystem.ts". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin vite:resolve] Module "node:child_process" has been externalized for browser compatibility, imported by "C:/Users/lenovo/Desktop/openclaw/src/process/exec.ts". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin vite:resolve] Module "node:path" has been externalized for browser compatibility, imported by "C:/Users/lenovo/Desktop/openclaw/src/process/exec.ts". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin vite:resolve] Module "node:util" has been externalized for browser compatibility, imported by "C:/Users/lenovo/Desktop/openclaw/src/process/exec.ts". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin vite:resolve] Module "node:module" has been externalized for browser compatibility, imported by "C:/Users/lenovo/Desktop/openclaw/src/logging/console.ts". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin vite:resolve] Module "node:util" has been externalized for browser compatibility, imported by "C:/Users/lenovo/Desktop/openclaw/src/logging/console.ts". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin vite:resolve] Module "node:fs" has been externalized for browser compatibility, imported by "C:/Users/lenovo/Desktop/openclaw/src/logging/logger.ts". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin vite:resolve] Module "node:module" has been externalized for browser compatibility, imported by "C:/Users/lenovo/Desktop/openclaw/src/logging/logger.ts". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin vite:resolve] Module "node:path" has been externalized for browser compatibility, imported by "C:/Users/lenovo/Desktop/openclaw/src/logging/logger.ts". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin vite:resolve] Module "node:child_process" has been externalized for browser compatibility, imported by "C:/Users/lenovo/Desktop/openclaw/src/process/spawn-utils.ts". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin vite:resolve] Module "node:fs" has been externalized for browser compatibility, imported by "C:/Users/lenovo/Desktop/openclaw/src/logging/config.ts". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin vite:resolve] Module "node:fs" has been externalized for browser compatibility, imported by "C:/Users/lenovo/Desktop/openclaw/src/infra/tmp-kai-dir.ts". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin vite:resolve] Module "node:os" has been externalized for browser compatibility, imported by "C:/Users/lenovo/Desktop/openclaw/src/infra/tmp-kai-dir.ts". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin vite:resolve] Module "node:path" has been externalized for browser compatibility, imported by "C:/Users/lenovo/Desktop/openclaw/src/infra/tmp-kai-dir.ts". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin vite:resolve] Module "node:path" has been externalized for browser compatibility, imported by "C:/Users/lenovo/Desktop/openclaw/src/plugins/registry.ts". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin vite:resolve] Module "node:fs" has been externalized for browser compatibility, imported by "C:/Users/lenovo/Desktop/openclaw/src/config/paths.ts". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin vite:resolve] Module "node:os" has been externalized for browser compatibility, imported by "C:/Users/lenovo/Desktop/openclaw/src/config/paths.ts". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin vite:resolve] Module "node:path" has been externalized for browser compatibility, imported by "C:/Users/lenovo/Desktop/openclaw/src/config/paths.ts". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin vite:resolve] Module "node:fs" has been externalized for browser compatibility, imported by "C:/Users/lenovo/Desktop/openclaw/src/utils.ts". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin vite:resolve] Module "node:os" has been externalized for browser compatibility, imported by "C:/Users/lenovo/Desktop/openclaw/src/utils.ts". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin vite:resolve] Module "node:path" has been externalized for browser compatibility, imported by "C:/Users/lenovo/Desktop/openclaw/src/utils.ts". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin vite:resolve] Module "node:os" has been externalized for browser compatibility, imported by "C:/Users/lenovo/Desktop/openclaw/src/infra/home-dir.ts". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin vite:resolve] Module "node:path" has been externalized for browser compatibility, imported by "C:/Users/lenovo/Desktop/openclaw/src/infra/home-dir.ts". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[32mΓ£ô[39m 198 modules transformed.
+Γ£ù Build failed in 516ms
+error during build:
+../src/media/mime.ts (2:9): "fileTypeFromBuffer" is not exported by "src/empty-stub.js", imported by "../src/media/mime.ts".
+file: C:/Users/lenovo/Desktop/openclaw/src/media/mime.ts:2:9
+
+1: import path from "node:path";
+2: import { fileTypeFromBuffer } from "file-type";
+            ^
+3: import { type MediaKind, mediaKindFromMime } from "./constants.js";
+
+    at getRollupError (file:///C:/Users/lenovo/Desktop/openclaw/node_modules/.pnpm/rollup@4.57.1/node_modules/rollup/dist/es/shared/parseAst.js:402:41)
+    at error (file:///C:/Users/lenovo/Desktop/openclaw/node_modules/.pnpm/rollup@4.57.1/node_modules/rollup/dist/es/shared/parseAst.js:398:42)
+    at Module.error (file:///C:/Users/lenovo/Desktop/openclaw/node_modules/.pnpm/rollup@4.57.1/node_modules/rollup/dist/es/shared/node-entry.js:17040:16)
+    at Module.traceVariable (file:///C:/Users/lenovo/Desktop/openclaw/node_modules/.pnpm/rollup@4.57.1/node_modules/rollup/dist/es/shared/node-entry.js:17452:29)
+    at ModuleScope.findVariable (file:///C:/Users/lenovo/Desktop/openclaw/node_modules/.pnpm/rollup@4.57.1/node_modules/rollup/dist/es/shared/node-entry.js:15070:39)
+    at FunctionScope.findVariable (file:///C:/Users/lenovo/Desktop/openclaw/node_modules/.pnpm/rollup@4.57.1/node_modules/rollup/dist/es/shared/node-entry.js:5673:38)
+    at FunctionBodyScope.findVariable (file:///C:/Users/lenovo/Desktop/openclaw/node_modules/.pnpm/rollup@4.57.1/node_modules/rollup/dist/es/shared/node-entry.js:5673:38)
+    at BlockScope.findVariable (file:///C:/Users/lenovo/Desktop/openclaw/node_modules/.pnpm/rollup@4.57.1/node_modules/rollup/dist/es/shared/node-entry.js:5673:38)
+    at Identifier.bind (file:///C:/Users/lenovo/Desktop/openclaw/node_modules/.pnpm/rollup@4.57.1/node_modules/rollup/dist/es/shared/node-entry.js:5447:40)
+    at CallExpression.bind (file:///C:/Users/lenovo/Desktop/openclaw/node_modules/.pnpm/rollup@4.57.1/node_modules/rollup/dist/es/shared/node-entry.js:2829:23)
+ΓÇëELIFECYCLEΓÇë Command failed with exit code 1.

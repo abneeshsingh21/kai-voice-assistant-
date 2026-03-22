@@ -1,0 +1,14 @@
+{
+  "name": "@kai/irc",
+  "version": "2026.2.18",
+  "description": "Kai IRC channel plugin",
+  "type": "module",
+  "devDependencies": {
+    "kai": "workspace:*"
+  },
+  "kai": {
+    "extensions": [
+      "./index.ts"
+    ]
+  }
+}

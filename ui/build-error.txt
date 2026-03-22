@@ -1,0 +1,18 @@
+[36mvite v7.3.1 [32mbuilding client environment for production...[36m[39m
+transforming...
+[plugin vite:resolve] Module "node:fs/promises" has been externalized for browser compatibility, imported by "C:/Users/lenovo/Desktop/openclaw/src/agents/tools/common.ts". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[plugin vite:resolve] Module "node:path" has been externalized for browser compatibility, imported by "C:/Users/lenovo/Desktop/openclaw/src/media/mime.ts". See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.
+[32mΓ£ô[39m 179 modules transformed.
+Γ£ù Build failed in 830ms
+error during build:
+[vite]: Rollup failed to resolve import "file-type" from "C:/Users/lenovo/Desktop/openclaw/src/media/mime.ts".
+This is most likely unintended because it can break your application at runtime.
+If you do want to externalize this module explicitly add it to
+`build.rollupOptions.external`
+    at viteLog (file:///C:/Users/lenovo/Desktop/openclaw/ui/node_modules/vite/dist/node/chunks/config.js:33635:57)
+    at onRollupLog (file:///C:/Users/lenovo/Desktop/openclaw/ui/node_modules/vite/dist/node/chunks/config.js:33665:7)
+    at onLog (file:///C:/Users/lenovo/Desktop/openclaw/ui/node_modules/vite/dist/node/chunks/config.js:33467:4)
+    at file:///C:/Users/lenovo/Desktop/openclaw/ui/node_modules/rollup/dist/es/shared/node-entry.js:20958:32
+    at Object.logger [as onLog] (file:///C:/Users/lenovo/Desktop/openclaw/ui/node_modules/rollup/dist/es/shared/node-entry.js:22945:9)
+    at ModuleLoader.handleInvalidResolvedId (file:///C:/Users/lenovo/Desktop/openclaw/ui/node_modules/rollup/dist/es/shared/node-entry.js:21689:26)
+    at file:///C:/Users/lenovo/Desktop/openclaw/ui/node_modules/rollup/dist/es/shared/node-entry.js:21647:26

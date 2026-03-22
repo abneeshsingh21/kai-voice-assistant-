@@ -1,0 +1,19 @@
+{
+  "name": "@kai/voice-call",
+  "version": "2026.2.18",
+  "description": "Kai voice-call plugin",
+  "type": "module",
+  "dependencies": {
+    "@sinclair/typebox": "0.34.48",
+    "ws": "^8.19.0",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "kai": "workspace:*"
+  },
+  "kai": {
+    "extensions": [
+      "./index.ts"
+    ]
+  }
+}

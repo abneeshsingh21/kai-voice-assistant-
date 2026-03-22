@@ -1,0 +1,18 @@
+{
+  "name": "@kai/memory-core",
+  "version": "2026.2.18",
+  "private": true,
+  "description": "Kai core memory search plugin",
+  "type": "module",
+  "devDependencies": {
+    "kai": "workspace:*"
+  },
+  "peerDependencies": {
+    "kai": ">=2026.1.26"
+  },
+  "kai": {
+    "extensions": [
+      "./index.ts"
+    ]
+  }
+}

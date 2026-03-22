@@ -1,0 +1,29 @@
+{
+  "name": "@kai/mattermost",
+  "version": "2026.2.18",
+  "private": true,
+  "description": "Kai Mattermost channel plugin",
+  "type": "module",
+  "devDependencies": {
+    "kai": "workspace:*"
+  },
+  "kai": {
+    "extensions": [
+      "./index.ts"
+    ],
+    "channel": {
+      "id": "mattermost",
+      "label": "Mattermost",
+      "selectionLabel": "Mattermost (plugin)",
+      "docsPath": "/channels/mattermost",
+      "docsLabel": "mattermost",
+      "blurb": "self-hosted Slack-style chat; install the plugin to enable.",
+      "order": 65
+    },
+    "install": {
+      "npmSpec": "@kai/mattermost",
+      "localPath": "extensions/mattermost",
+      "defaultChoice": "npm"
+    }
+  }
+}

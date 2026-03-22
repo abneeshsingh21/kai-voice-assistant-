@@ -1,0 +1,520 @@
+/* Fonts loaded via <link> in index.html for CSP compatibility */
+
+:root {
+  /* ============================================
+     KAI — Indian Female AI Assistant Theme
+     Warm Saffron Gold + Royal Purple
+     ============================================ */
+
+  /* Background — Warm deep purple-black with depth */
+  --bg: #0d0b14;
+  --bg-accent: #100e18;
+  --bg-elevated: #16131f;
+  --bg-hover: #1e1a2c;
+  --bg-muted: #1e1a2c;
+  --bg-secondary: #16131f;
+  --bg-subtle: #100e18;
+  --bg-content: #0d0b14;
+
+  /* Card / Surface — Rich warm darks */
+  --card: #14111d;
+  --card-foreground: #f5f0fa;
+  --card-highlight: rgba(245, 166, 35, 0.05);
+  --popover: #14111d;
+  --popover-foreground: #f5f0fa;
+
+  /* Panel */
+  --panel: #0d0b14;
+  --panel-strong: #16131f;
+  --panel-hover: #1e1a2c;
+  --chrome: rgba(13, 11, 20, 0.95);
+  --chrome-strong: rgba(13, 11, 20, 0.98);
+
+  /* Text — Warm off-white */
+  --text: #e0d8ec;
+  --text-strong: #faf7ff;
+  --chat-text: #e0d8ec;
+  --muted: #8b7fa3;
+  --muted-strong: #6b5f83;
+  --muted-foreground: #8b7fa3;
+  --text-muted: #8b7fa3;
+
+  /* Border — Subtle purple-tinted */
+  --border: #2a2440;
+  --border-strong: #3d3560;
+  --border-hover: #524a78;
+  --input: #2a2440;
+  --border-color: #2a2440;
+  --ring: #f5a623;
+
+  /* Primary Accent — Warm Saffron Gold ✨ */
+  --accent: #f5a623;
+  --accent-hover: #ffbd4f;
+  --accent-muted: #f5a623;
+  --accent-subtle: rgba(245, 166, 35, 0.15);
+  --accent-foreground: #0d0b14;
+  --accent-glow: rgba(245, 166, 35, 0.25);
+  --primary: #f5a623;
+  --primary-foreground: #0d0b14;
+
+  /* Secondary — Royal Purple */
+  --secondary: #1e1a2c;
+  --secondary-foreground: #f5f0fa;
+  --accent-2: #9b59b6;
+  --accent-2-muted: rgba(155, 89, 182, 0.7);
+  --accent-2-subtle: rgba(155, 89, 182, 0.15);
+
+  /* Semantic — Vibrant */
+  --ok: #2ecc71;
+  --ok-muted: rgba(46, 204, 113, 0.75);
+  --ok-subtle: rgba(46, 204, 113, 0.12);
+  --destructive: #e74c3c;
+  --destructive-foreground: #faf7ff;
+  --warn: #f39c12;
+  --warn-muted: rgba(243, 156, 18, 0.75);
+  --warn-subtle: rgba(243, 156, 18, 0.12);
+  --danger: #e74c3c;
+  --danger-muted: rgba(231, 76, 60, 0.75);
+  --danger-subtle: rgba(231, 76, 60, 0.12);
+  --info: #3498db;
+  --success-color: #2ecc71;
+  --warning-color: #f39c12;
+  --danger-color: #e74c3c;
+
+  /* Focus — Golden glow */
+  --focus: rgba(245, 166, 35, 0.25);
+  --focus-ring: 0 0 0 2px var(--bg), 0 0 0 4px var(--ring);
+  --focus-glow:
+    0 0 0 2px var(--bg), 0 0 0 4px var(--ring), 0 0 20px var(--accent-glow);
+
+  /* Grid */
+  --grid-line: rgba(155, 89, 182, 0.06);
+
+  /* Theme transition */
+  --theme-switch-x: 50%;
+  --theme-switch-y: 50%;
+
+  /* Typography — Outfit for modern, friendly, premium feel */
+  --mono:
+    "Fira Code", ui-monospace, SFMono-Regular, "SF Mono", Menlo, Monaco,
+    Consolas, monospace;
+  --font-mono:
+    "Fira Code", ui-monospace, SFMono-Regular, "SF Mono", Menlo, Monaco,
+    Consolas, monospace;
+  --font-body:
+    "Outfit", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-display:
+    "Outfit", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+  /* Shadows — Warm purple-tinted */
+  --shadow-sm: 0 1px 2px rgba(13, 11, 20, 0.3);
+  --shadow-md:
+    0 4px 12px rgba(13, 11, 20, 0.35), 0 0 0 1px rgba(155, 89, 182, 0.05);
+  --shadow-lg:
+    0 12px 28px rgba(13, 11, 20, 0.45), 0 0 0 1px rgba(155, 89, 182, 0.05);
+  --shadow-xl:
+    0 24px 48px rgba(13, 11, 20, 0.5), 0 0 0 1px rgba(155, 89, 182, 0.05);
+  --shadow-glow: 0 0 30px var(--accent-glow);
+
+  /* Radii — Rounded and friendly */
+  --radius-sm: 8px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 18px;
+  --radius-full: 9999px;
+  --radius: 10px;
+
+  /* Transitions — Smooth and polished */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --duration-fast: 120ms;
+  --duration-normal: 200ms;
+  --duration-slow: 350ms;
+
+  color-scheme: dark;
+}
+
+/* ============================================
+   Light theme — Warm cream Indian elegance
+   ============================================ */
+:root[data-theme="light"] {
+  --bg: #fff8f0;
+  --bg-accent: #fff3e6;
+  --bg-elevated: #ffffff;
+  --bg-hover: #ffecd6;
+  --bg-muted: #ffecd6;
+  --bg-secondary: #fff3e6;
+  --bg-subtle: #fff8f0;
+  --bg-content: #fff5eb;
+
+  --card: #ffffff;
+  --card-foreground: #1a0e2e;
+  --card-highlight: rgba(245, 166, 35, 0.06);
+  --popover: #ffffff;
+  --popover-foreground: #1a0e2e;
+
+  --panel: #fff8f0;
+  --panel-strong: #fff3e6;
+  --panel-hover: #ffecd6;
+  --chrome: rgba(255, 248, 240, 0.95);
+  --chrome-strong: rgba(255, 248, 240, 0.98);
+
+  --text: #3d2e5c;
+  --text-strong: #1a0e2e;
+  --chat-text: #3d2e5c;
+  --muted: #7b6f94;
+  --muted-strong: #5d5175;
+  --muted-foreground: #7b6f94;
+  --text-muted: #7b6f94;
+
+  --border: #e8ddd0;
+  --border-strong: #d4c4b0;
+  --border-hover: #b8a48c;
+  --input: #e8ddd0;
+  --border-color: #e8ddd0;
+
+  --accent: #d4870e;
+  --accent-hover: #e89b1d;
+  --accent-muted: #d4870e;
+  --accent-subtle: rgba(212, 135, 14, 0.12);
+  --accent-foreground: #ffffff;
+  --accent-glow: rgba(212, 135, 14, 0.15);
+  --primary: #d4870e;
+  --primary-foreground: #ffffff;
+
+  --secondary: #f5f0fa;
+  --secondary-foreground: #3d2e5c;
+  --accent-2: #8e44ad;
+  --accent-2-muted: rgba(142, 68, 173, 0.75);
+  --accent-2-subtle: rgba(142, 68, 173, 0.12);
+
+  --ok: #27ae60;
+  --ok-muted: rgba(39, 174, 96, 0.75);
+  --ok-subtle: rgba(39, 174, 96, 0.1);
+  --destructive: #c0392b;
+  --destructive-foreground: #faf7ff;
+  --warn: #e67e22;
+  --warn-muted: rgba(230, 126, 34, 0.75);
+  --warn-subtle: rgba(230, 126, 34, 0.1);
+  --danger: #c0392b;
+  --danger-muted: rgba(192, 57, 43, 0.75);
+  --danger-subtle: rgba(192, 57, 43, 0.1);
+  --info: #2980b9;
+  --success-color: #27ae60;
+  --warning-color: #e67e22;
+  --danger-color: #c0392b;
+
+  --focus: rgba(212, 135, 14, 0.2);
+  --focus-glow:
+    0 0 0 2px var(--bg), 0 0 0 4px var(--ring), 0 0 16px var(--accent-glow);
+
+  --grid-line: rgba(142, 68, 173, 0.06);
+
+  /* Light shadows — warm tinted */
+  --shadow-sm: 0 1px 2px rgba(26, 14, 46, 0.06);
+  --shadow-md:
+    0 4px 12px rgba(26, 14, 46, 0.08), 0 0 0 1px rgba(26, 14, 46, 0.04);
+  --shadow-lg:
+    0 12px 28px rgba(26, 14, 46, 0.12), 0 0 0 1px rgba(26, 14, 46, 0.04);
+  --shadow-xl:
+    0 24px 48px rgba(26, 14, 46, 0.15), 0 0 0 1px rgba(26, 14, 46, 0.04);
+  --shadow-glow: 0 0 24px var(--accent-glow);
+
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font: 400 14px/1.55 var(--font-body);
+  letter-spacing: -0.01em;
+  background: var(--bg);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Theme transition */
+@keyframes theme-circle-transition {
+  0% {
+    clip-path: circle(
+      0% at var(--theme-switch-x, 50%) var(--theme-switch-y, 50%)
+    );
+  }
+  100% {
+    clip-path: circle(
+      150% at var(--theme-switch-x, 50%) var(--theme-switch-y, 50%)
+    );
+  }
+}
+
+html.theme-transition {
+  view-transition-name: theme;
+}
+
+html.theme-transition::view-transition-old(theme) {
+  mix-blend-mode: normal;
+  animation: none;
+  z-index: 1;
+}
+
+html.theme-transition::view-transition-new(theme) {
+  mix-blend-mode: normal;
+  z-index: 2;
+  animation: theme-circle-transition 0.4s var(--ease-out) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.theme-transition::view-transition-old(theme),
+  html.theme-transition::view-transition-new(theme) {
+    animation: none !important;
+  }
+}
+
+kai-app {
+  display: block;
+  position: relative;
+  z-index: 1;
+  min-height: 100vh;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+::selection {
+  background: var(--accent-subtle);
+  color: var(--text-strong);
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: var(--radius-full);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--border-strong);
+}
+
+/* ============================================
+   Animations — Premium and polished
+   ============================================ */
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes scale-in {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes dashboard-enter {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+@keyframes pulse-subtle {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.7;
+  }
+}
+
+@keyframes glow-pulse {
+  0%,
+  100% {
+    box-shadow: 0 0 0 rgba(245, 166, 35, 0);
+  }
+  50% {
+    box-shadow: 0 0 20px var(--accent-glow);
+  }
+}
+
+/* Kai avatar floating animation */
+@keyframes kai-float {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-3px);
+  }
+}
+
+/* Golden shimmer effect */
+@keyframes golden-shimmer {
+  0% {
+    background-position: -200% center;
+  }
+  100% {
+    background-position: 200% center;
+  }
+}
+
+/* Breathing ring animation for avatar */
+@keyframes breathe-ring {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(245, 166, 35, 0.4);
+  }
+  50% {
+    box-shadow: 0 0 0 4px rgba(245, 166, 35, 0);
+  }
+}
+
+/* Stagger animation delays for grouped elements */
+.stagger-1 {
+  animation-delay: 0ms;
+}
+.stagger-2 {
+  animation-delay: 50ms;
+}
+.stagger-3 {
+  animation-delay: 100ms;
+}
+.stagger-4 {
+  animation-delay: 150ms;
+}
+.stagger-5 {
+  animation-delay: 200ms;
+}
+.stagger-6 {
+  animation-delay: 250ms;
+}
+
+/* Focus visible styles */
+:focus-visible {
+  outline: none;
+  box-shadow: var(--focus-ring);
+}
+
+/* ============================================
+   Kai Brand Enhancements
+   ============================================ */
+
+/* Glassmorphism mixin via class */
+.glass {
+  background: rgba(20, 17, 29, 0.6);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(155, 89, 182, 0.1);
+}
+
+:root[data-theme="light"] .glass {
+  background: rgba(255, 255, 255, 0.7);
+  border-color: rgba(212, 135, 14, 0.1);
+}
+
+/* Kai avatar container */
+.kai-avatar-container {
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-full);
+  overflow: hidden;
+  animation:
+    kai-float 3s ease-in-out infinite,
+    breathe-ring 3s ease-in-out infinite;
+  flex-shrink: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(245, 166, 35, 0.15),
+    rgba(155, 89, 182, 0.15)
+  );
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.kai-avatar-container dotlottie-player,
+.kai-avatar-container lottie-player {
+  width: 100%;
+  height: 100%;
+}
+
+/* Golden gradient text for brand */
+.kai-brand-gradient {
+  background: linear-gradient(135deg, #f5a623, #ffbd4f, #f5a623);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: golden-shimmer 3s linear infinite;
+}
+
+/* Status dot with glow */
+.kai-status-glow {
+  animation: glow-pulse 2s ease-in-out infinite;
+}
